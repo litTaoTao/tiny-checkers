@@ -1,8 +1,11 @@
-# Tiny checkers engine
-
+Tiny checkers engine
+[!make.fun bounty](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+!rank
+!reward
+Entry for the make.fun bounty
+The strongest checkers engine in 4 KB of Python.
 A deterministic 8x8 English draughts engine in one standard-library Python
-file (`main.py`, 4,095 bytes) for the make.fun tiny-checkers bounty.
-
+file (main.py, 4,095 bytes).
 Negamax alpha-beta with iterative deepening to a fixed 18,000-node budget,
 PVS, capture quiescence, a transposition table keyed with the no-capture
 ply count, killer/TT move ordering, and root-move memoization. Evaluation:
